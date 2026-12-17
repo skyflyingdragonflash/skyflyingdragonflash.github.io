@@ -7,9 +7,13 @@ author_profile: true
 
 ## Academic
 
+**Young Fellow**, [Design Automation Conference (DAC)](https://www.dac.com/2026/dac-young-fellows), 2026.
+
 **Excellent Graduation Design**, 2023. *Awarded by [SCUT](https://www.scut.edu.cn/)*
 
 ## Industry
+
+**Outstanding Achievement Award**, PyAether Ecosystem Event 2026, 2026. *Organized by [Empyrean](https://www.empyrean.com.cn/)*
 
 **Best Achievement Award**, [PyAether Ecosystem Event 2025](https://www.empyrean.com.cn/article/item-221.html), 2025. *Organized by [Empyrean](https://www.empyrean.com.cn/)*
 
