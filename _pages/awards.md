@@ -13,7 +13,7 @@ author_profile: true
 
 ## Industry
 
-**Outstanding Achievement Award**, PyAether Ecosystem Event 2026, 2026. *Organized by [Empyrean](https://www.empyrean.com.cn/)*
+**Outstanding Achievement Award**, [PyAether Ecosystem Event 2026](https://www.empyrean.com.cn/solutions/index-128.html), 2026. *Organized by [Empyrean](https://www.empyrean.com.cn/)*
 
 **Best Achievement Award**, [PyAether Ecosystem Event 2025](https://www.empyrean.com.cn/article/item-221.html), 2025. *Organized by [Empyrean](https://www.empyrean.com.cn/)*
 
