@@ -16,7 +16,7 @@ redirect_from:
   <div class="info-line"><a href="https://www2.scut.edu.cn/microelectronics/" class="info-link">School of Microelectronics</a></div>
   <div class="info-line"><a href="https://www.scut.edu.cn/" class="info-link">South China University of Technology</a></div>
 
-  <div class="info-line" style="margin-top: 0.8em;"><a href="{{ '/cv/' | relative_url }}" class="info-link" target="_blank" rel="noopener noreferrer">CV</a></div>
+  <div class="info-line" style="margin-top: 0.8em;"><a href="{{ '/cv/?v=2' | relative_url }}" class="info-link" target="_blank" rel="noopener noreferrer">CV</a></div>
 </div>
 
 ## About
@@ -24,7 +24,7 @@ redirect_from:
 I am currently a joint Ph.D. student between CUHK-Shenzhen and CUHK in the [School of Science and Engineering](https://sse.cuhk.edu.cn/), [the Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/), supervised by [Prof. Tinghuan Chen](https://mypage.cuhk.edu.cn/academics/chentinghuan/) (CUHK-Shenzhen) and co-supervised by [Prof. Bei Yu](https://www.cse.cuhk.edu.hk/~byu/index.html) (CUHK) from 2023.
 Previously, I received my B.Eng. degree in Microelectronics Science and Engineering from the [School of Microelectronics](https://www2.scut.edu.cn/microelectronics/), [South China University of Technology](https://www.scut.edu.cn/) in 2023.
 
-My research interests include **machine learning** and **algorithm optimization** for **analog EDA**.
+My research interests include **AI**, **optimization**, and **numerical computing** for **Electronic Design Automation (EDA)**.
 
 ## Contact
 
