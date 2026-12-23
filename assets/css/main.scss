@@ -81,10 +81,19 @@ body::before {
 }
 
 .author__avatar img {
-  width: 150px;
-  height: auto;
-  // border: 3px solid $purple;
-  // border-radius: 9px;
+  width: 154px;
+  height: 192px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px;
+  border: 1px solid $border-color;
+  box-shadow: 0 8px 26px rgba(45, 16, 48, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.author__avatar img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(107, 15, 100, 0.14);
 }
 
 .author__content {
