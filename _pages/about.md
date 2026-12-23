@@ -15,6 +15,8 @@ redirect_from:
   <div class="info-line info-title" style="margin-top: 0.8em;">B.Eng.</div>
   <div class="info-line"><a href="https://www2.scut.edu.cn/microelectronics/" class="info-link">School of Microelectronics</a></div>
   <div class="info-line"><a href="https://www.scut.edu.cn/" class="info-link">South China University of Technology</a></div>
+
+  <div class="info-line" style="margin-top: 0.8em;"><a href="{{ '/cv/' | relative_url }}" class="info-link" target="_blank" rel="noopener noreferrer"><strong>Curriculum Vitae (CV)</strong></a></div>
 </div>
 
 ## About

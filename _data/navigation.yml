@@ -13,3 +13,6 @@ main:
 
   - title: "Recommend"
     url: /recommendations/
+
+  - title: "CV"
+    url: /cv/
